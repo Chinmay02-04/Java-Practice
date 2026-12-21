@@ -22,6 +22,7 @@ This repository contains my daily Java programming practice, covering Core Java 
 - Recursion
 - Strings
 - Threads
+- Wrapper
 
 ### 2. Data Structures
 - ArrayList
